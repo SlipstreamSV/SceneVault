@@ -159,5 +159,28 @@ respective licenses and copyright notices.
 Special thanks to the developers and contributors
 of these projects for their work.
 
+## Disclaimer and Limitation of Liability
 
+SceneVault is provided free of charge on an **"AS IS" and "AS AVAILABLE" basis**, without warranties of any kind, either express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, reliability, accuracy, security, and non-infringement.
+
+Use of SceneVault is entirely at your own risk. To the maximum extent permitted by applicable law, the developer, contributors, and distributors shall not be held liable for any direct, indirect, incidental, special, consequential, or other damages arising from the installation, use, misuse, or inability to use this software.
+
+This includes, but is not limited to:
+
+- Loss, corruption, modification, or accidental deletion of files and data.
+- System instability, crashes, hardware or software damage.
+- Security vulnerabilities, privacy breaches, or unauthorized access.
+- Issues arising from third-party software, libraries, plugins, websites, or external services.
+- Financial losses, business interruptions, or other damages.
+- Legal consequences resulting from the user's activities or use of the software.
+
+Users are solely responsible for maintaining backups of their files, protecting their personal information, and ensuring that their use of SceneVault complies with all applicable laws, copyright regulations, and third-party terms of service.
+
+SceneVault is a media management and playback application. The developer does not provide, host, distribute, or endorse any media content accessed, downloaded, organized, or played through the application.
+
+Third-party components remain subject to their respective licenses and terms of use.
+
+The developer makes no guarantee regarding continued availability, future updates, technical support, or compatibility with any particular hardware or software configuration.
+
+Nothing in this disclaimer is intended to exclude or limit liability where such exclusion or limitation is prohibited by applicable law.
 
