@@ -37,7 +37,7 @@ Thanks for checking it out!
 ### Home Dashboard
 Library statistics, favorites, recently watched videos and Movie of the Day.
 
-![Home](screenshots/01-Home.png)
+![Home](01-Home.png)
 
 ### Video Library
 Advanced browsing, searching, sorting and filtering.
