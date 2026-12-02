@@ -62,9 +62,79 @@ Tabbed browsing, browser extensions, NZB capture and SABnzbd integration.
 *Screenshots have been censored for public presentation.*
 
 
+## Required Software
+
+- .NET 10 Desktop Runtime (x64, 10.0.15 or newer 10.0 patch)
+  Required to run SceneVault.
+  https://dotnet.microsoft.com/download/dotnet/10.0
+
+- Microsoft Visual C++ Redistributable (x64)
+  Required for native library support.
+  https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+
+- VLC Media Player (64-bit)
+  Required for integrated video playback.
+  https://get.videolan.org/vlc/last/win64/
+
+- FFmpeg and FFprobe
+  Required for thumbnail generation, media processing, video analysis and repair.
+  https://ffmpeg.org/download.html
+
+- Microsoft WebView2 Evergreen Runtime
+  Required for the integrated web browser.
+  https://developer.microsoft.com/microsoft-edge/webview2/
+
+
+## Additional Software for BinoVR Playback
+
+Only required when using the included customized BinoVR player.
+
+- Qt 6.12.1 (MSVC 2022, 64-bit, including Multimedia and SVG)
+  Provides the runtime libraries required by BinoVR.
+  https://www.qt.io/development/download-open-source
+
+- OpenVR SDK 2.15.6
+  Provides the VR hardware interface for BinoVR.
+  https://github.com/ValveSoftware/openvr/releases/tag/v2.15.6
+
+- SteamVR
+  Required for compatible VR headset and controller operation.
+  https://store.steampowered.com/app/250820/SteamVR/
+
+
+## Optional Software
+
+- SABnzbd
+  Enables integrated Usenet downloading and download management.
+  https://sabnzbd.org/downloads
+
+- Whirligig
+  Alternative external VR video player.
+  https://www.whirligig.xyz/
+
+
+## Automatically Included or Acquired
+
+The following components are managed by SceneVault and do not require manual installation:
+
+- Customized BinoVR player
+- OpenCV / OpenCvSharp
+- ONNX Runtime
+- Facial recognition AI models
+- USearch
+- SQLite
+- LibVLCSharp
+- Other required application libraries
+
+Visual Studio, the .NET SDK, Python and CMake are not required.
+
+VLC and FFmpeg may also be used as portable installations.
+Software that is already installed does not need to be installed again.
+
 ## License & Acknowledgments
 
 SceneVault is developed by SlipStream with coding done by OpenAI.
+
 
 ### Third-Party Components
 
